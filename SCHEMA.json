@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "description": "Skip-Ad-Data NDJSON 记录格式（data/issues/YYYY-MM.jsonl 每行一条）",
+  "record": {
+    "schema": "格式版本（当前 1）",
+    "number": "主仓库 issue 编号（主键，不可变）",
+    "isPR": "PR 标记（ETL 已排除，防御性保留）",
+    "title": "标题（截断 200）",
+    "state": "open / closed",
+    "created": "创建时间 ISO（决定所在月分片）",
+    "updated": "最后更新时间 ISO（增量游标依据）",
+    "closed": "关闭时间或 null",
+    "source": "machine（[引擎日志] 自动上报）/ form（Issue Forms 表单）/ manual（自由文本）",
+    "fields": "表单锚点字段（### label → 内容，截断 200）",
+    "machine": { "appVersion": "App 版本", "appVersionCode": "App versionCode", "deviceId": "上传设备号（归并键）", "deviceModel": "设备型号行" },
+    "labels": "主仓库标签名列表",
+    "comments": "评论数",
+    "dedup": "sha1(norm(title)|norm(目标应用)) —— 同哈希 = 同源反馈聚合计数"
+  },
+  "files": {
+    "data/issues/YYYY-MM.jsonl": "月度分片（按 created 归片，幂等整行替换）",
+    "data/dedup-index.json": "{hash: {number, title, count}}",
+    "data/state.json": "{lastRun, lastSeenUpdated, repo}",
+    "data/reports/YYYY-Www.md": "每周一 09:00 UTC 自动周报"
+  }
+}
