@@ -143,14 +143,16 @@ function machineFromTitle(title) {
 // ---------- 拉取 ----------
 
 async function gh(path) {
-  const res = await fetch(`https://api.github.com${path}`, {
+  // 兼容两种入参：完整 URL（API 常量）或纯路径（/repos/…）——避免双重拼接出畸形 URL。
+  const url = path.startsWith('http') ? path : `https://api.github.com${path}`;
+  const res = await fetch(url, {
     headers: {
       Accept: 'application/vnd.github+json',
       Authorization: TOKEN ? `Bearer ${TOKEN}` : '',
       'User-Agent': 'skip-ad-data-etl',
     },
   });
-  if (!res.ok) throw new Error(`GitHub API ${res.status}: ${path}`);
+  if (!res.ok) throw new Error(`GitHub API ${res.status}: ${url}`);
   return res;
 }
 
@@ -325,7 +327,9 @@ function weeklyReport() {
 if (isMain) {
   const main = WEEKLY ? weeklyReport : sync;
   main().catch((e) => {
-    console.error('ETL failed:', e.message);
+    // fetch 的 TypeError 只报 "fetch failed"，真实原因在 e.cause（Invalid URL / DNS / TLS…）。
+    const cause = e?.cause ? ` | cause: ${e.cause?.message || e.cause}` : '';
+    console.error('ETL failed:', e?.message || e, cause);
     process.exit(1);
   });
 }
