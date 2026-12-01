@@ -8,14 +8,16 @@
 # ① 网页端手动添加：新建 .github/workflows/etl.yml，粘贴本文件内容；
 # ② 令牌补 workflow scope 后 git mv docs/ci-workflows/etl.yml .github/workflows/etl.yml 并推送。
 #
-# 频率：增量同步每 10 分钟；周报每周一 09:00 UTC；支持手动触发（sync/weekly/backfill）。
+# 频率：增量同步每 10 分钟（3/13/23/33/43/53 分——错开整点高负载丢档窗口，
+#       GitHub 文档明确提示整点档 scheduled runs 易被丢弃/延迟）；周报每周一 09:07 UTC；
+#       支持手动触发（sync/weekly/backfill）。
 
 name: issue-etl
 
 on:
   schedule:
-    - cron: '*/10 * * * *'
-    - cron: '0 9 * * 1'
+    - cron: '3,13,23,33,43,53 * * * *'
+    - cron: '7 9 * * 1'
   workflow_dispatch:
     inputs:
       mode:
@@ -37,7 +39,7 @@ concurrency:
 jobs:
   sync:
     name: 增量同步
-    if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'sync' || inputs.mode == 'backfill') || github.event.schedule == '*/10 * * * *'
+    if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'sync' || inputs.mode == 'backfill') || github.event.schedule == '3,13,23,33,43,53 * * * *'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -54,7 +56,7 @@ jobs:
 
   weekly:
     name: 周报
-    if: (github.event_name == 'workflow_dispatch' && inputs.mode == 'weekly') || github.event.schedule == '0 9 * * 1'
+    if: (github.event_name == 'workflow_dispatch' && inputs.mode == 'weekly') || github.event.schedule == '7 9 * * 1'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
