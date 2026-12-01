@@ -1,0 +1,67 @@
+# Skip-Ad-Data ETL（issue → NDJSON 数据仓库）
+#
+# PAT-free 架构：本 workflow 用本仓库自带 GITHUB_TOKEN 认证读主仓库（公开、5000 req/h）
+# 并 commit 回本仓库——零 PAT、零 workflow scope 依赖、零跨仓写。
+# 绝不写主仓库（评论/关闭/打标由主仓库 issue-gardener 负责）。
+#
+# 激活方式（二选一，同主仓库 issue-gardener 先例）：
+# ① 网页端手动添加：新建 .github/workflows/etl.yml，粘贴本文件内容；
+# ② 令牌补 workflow scope 后 git mv docs/ci-workflows/etl.yml .github/workflows/etl.yml 并推送。
+#
+# 频率：增量同步每 10 分钟；周报每周一 09:00 UTC；支持手动触发（sync/weekly/backfill）。
+
+name: issue-etl
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: '运行模式'
+        type: choice
+        default: sync
+        options:
+          - sync
+          - weekly
+          - backfill
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etl
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: 增量同步
+    if: github.event_name == 'workflow_dispatch' && (inputs.mode == 'sync' || inputs.mode == 'backfill') || github.event.schedule == '*/10 * * * *'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 清游标（backfill 模式）
+        if: inputs.mode == 'backfill'
+        run: rm -f data/state.json
+      - name: 运行 ETL
+        run: node scripts/etl.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  weekly:
+    name: 周报
+    if: (github.event_name == 'workflow_dispatch' && inputs.mode == 'weekly') || github.event.schedule == '0 9 * * 1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 生成周报
+        run: node scripts/etl.mjs --weekly
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
