@@ -21,11 +21,13 @@ import { execSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import path from 'node:path';
 
-/** 主模块检测——被 import 做单测时不触发任何网络/git 副作用。 */
+/** 主模块检测——被 import 做单测时不触发任何网络/git 副作用。
+ *  注意：fileURLToPath 只接受 file:// URL；argv[1] 是普通路径，必须 path.resolve 后比较。 */
 const isMain =
   process.argv[1] && process.argv[1].endsWith('etl.mjs') &&
-  fileURLToPath(import.meta.url) === fileURLToPath(process.argv[1]);
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 
 const MAIN_REPO = process.env.MAIN_REPO || 'xiaobaiba999/Skip-Ad';
 const TOKEN = process.env.GITHUB_TOKEN || '';
