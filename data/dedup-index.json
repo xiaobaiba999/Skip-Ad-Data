@@ -107,7 +107,7 @@
  "e5ba4b188d8f399390a07f205778cce579c51799": {
   "number": 788,
   "title": "[引擎日志][v8.1.4] HONOR PTP-AN60（手动上传）",
-  "count": 34
+  "count": 35
  },
  "a785c170735cf42f5d8002fcc6ef9c31c0e23b54": {
   "number": 787,
@@ -752,7 +752,7 @@
  "fc501592834d08fba95c6b82a23ace94e3c7417a": {
   "number": 640,
   "title": "[引擎日志][v8.1.4] samsung SM-S9280（手动上传）",
-  "count": 1
+  "count": 2
  },
  "ec486870111fd5544451e76da27177e4b72c0e5d": {
   "number": 631,
@@ -1147,7 +1147,7 @@
  "0d26e04054da07d99cdce85ab682201ee730b7e1": {
   "number": 66,
   "title": "[引擎日志][v5.2.0] Redmi 25060RK16C（手动上传）",
-  "count": 27
+  "count": 28
  },
  "5f8fc74060aba325d3e426028210fcf63afc6ff0": {
   "number": 112,
@@ -1187,7 +1187,7 @@
  "02c42b89e86ea7db79dba654f36b3c9bbebc9314": {
   "number": 62,
   "title": "[引擎日志][v5.3.0] Xiaomi 2410DPN6CC（手动上传）",
-  "count": 52
+  "count": 53
  },
  "862eb5b1448c16a74253f0de292f5941eecae49c": {
   "number": 98,
@@ -1232,7 +1232,7 @@
  "b8f1f7188bfd7d86f9a5b3f52af840ed685476a0": {
   "number": 471,
   "title": "[引擎日志][v8.1.5] OnePlus PHK110（手动上传）",
-  "count": 44
+  "count": 46
  },
  "0bcf20f6286abb4c6781b08b48be57a0996d82fe": {
   "number": 467,
@@ -1472,7 +1472,7 @@
  "c220e186726d9be7c55de22762ef5f1b664b90f6": {
   "number": 275,
   "title": "[引擎日志][v8.1.3] Xiaomi 23127PN0CC（手动上传）",
-  "count": 22
+  "count": 23
  },
  "01f26e392066a8b1551cd7953646ab27fab3cf77": {
   "number": 272,
@@ -2362,7 +2362,7 @@
  "c95dc2e224e66e2523fc66b5e7e0b0ca6088e6b8": {
   "number": 2122,
   "title": "[意见反馈][v8.2.7] 更新下载问题 · 更新最新版本（realme RMX3031）",
-  "count": 2
+  "count": 3
  },
  "f50c035965b516bc352487d514cb8c265f01380c": {
   "number": 2121,
@@ -2642,7 +2642,7 @@
  "e798717023ea1b3c237f70656a9164324794d7e5": {
   "number": 1927,
   "title": "[引擎日志][v8.1.3] Xiaomi 25113PN0EC（手动上传）",
-  "count": 4
+  "count": 5
  },
  "a0ae8556eb4e2dc4347000a0737729cab55f7c6a": {
   "number": 1926,
@@ -3187,7 +3187,7 @@
  "45c20cbf476828ef3a73efcaec846a2a66e00bf4": {
   "number": 2170,
   "title": "[引擎日志][v2.1.10] vivo V2458A（手动上传）",
-  "count": 1
+  "count": 3
  },
  "8914a1e603f6d20ae790eb6cb5e0806d7a51b0fa": {
   "number": 1492,
@@ -3222,46 +3222,71 @@
  "f633a55bb043dc8fd8ffeb5f3e54899a429551fd": {
   "number": 2168,
   "title": "[引擎日志][v2.1.10] vivo V2548A（手动上传）",
-  "count": 1
+  "count": 2
  },
  "6e4114dce4adc62a339219ec4a8c6057408cfff6": {
   "number": 2166,
   "title": "[意见反馈][v2.1.10] 功能建议 · 功能建议·aweme（vivo V2307A）",
-  "count": 1
+  "count": 2
  },
  "0996fc5775ec6ccf3642d272eadb8128cba0370c": {
   "number": 2165,
   "title": "[意见反馈][v2.1.9] 广告没跳过 · 朋友圈广告没有跳过（Redmi 23049RAD8C）",
-  "count": 1
+  "count": 2
  },
  "5d23f3dca3e0cc3053c8af09cf079479665275c0": {
   "number": 2164,
   "title": "[意见反馈][v2.1.10] 跳过太慢 · 大麦跳过太慢（vivo V2505A）",
-  "count": 1
+  "count": 2
  },
  "cf415d45a37c2b0c0211dee0d10e646ca8c5cee2": {
   "number": 2163,
   "title": "[引擎日志][v2.1.10] vivo V2426A（手动上传）",
-  "count": 1
+  "count": 2
  },
  "b037b11acb27b8af3298b51f7f318adf909b94ce": {
   "number": 2162,
   "title": "[引擎日志][v2.1.10] Redmi 25102RKBEC（手动上传）",
-  "count": 1
+  "count": 2
  },
  "239b2b8864281e87135a1369e92be9ac58457fc2": {
   "number": 2161,
   "title": "[意见反馈][v2.1.10] 功能建议 · 开屏卫士本身不支持最近应用任务加锁（OnePlus PKG110）",
-  "count": 1
+  "count": 2
  },
  "49a497ffa3969f1c16043d704ebf2d4705287891": {
   "number": 2160,
   "title": "[引擎日志][v2.1.10] OnePlus PKG110（手动上传）",
-  "count": 1
+  "count": 2
  },
  "a052642774eb573646e0359586249359b5cc118e": {
   "number": 2159,
   "title": "[引擎日志][v2.1.10] vivo V2502A（手动上传）",
+  "count": 2
+ },
+ "a169147a590ed4e579a520c76730a618da34c31c": {
+  "number": 2183,
+  "title": "[引擎日志][v2.1.13] samsung SM-G9860（手动上传）",
+  "count": 1
+ },
+ "fe78cf01533e31c0e3e473f97b74efb6a0a6f5be": {
+  "number": 2182,
+  "title": "[意见反馈][v2.1.13] 功能建议 · 快照小按钮识别不出（Xiaomi 23127PN0CC）",
+  "count": 1
+ },
+ "a3b31a615f8cb3c5411b3f07db8e717424ea7ab4": {
+  "number": 2178,
+  "title": "[意见反馈][v2.1.10] 功能建议 · 出一个快照点那个按钮自动生成，有些×匹配不到（Xiaomi 23127PN0CC）",
+  "count": 1
+ },
+ "fa2552b8cbf8bde436a55fe7cc47048f62064ca8": {
+  "number": 2181,
+  "title": "[引擎日志][v2.1.12] samsung SM-S9280（72小时自动 · 设备 ab6a68b1）",
+  "count": 1
+ },
+ "79cec36b8a303a498ab7fd8112fb08fdfb06d541": {
+  "number": 2180,
+  "title": "TOKEN_PROBE_v2.1.13_RELEASE_GATE",
   "count": 1
  }
 }
