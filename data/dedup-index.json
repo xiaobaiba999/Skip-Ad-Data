@@ -107,7 +107,7 @@
  "e5ba4b188d8f399390a07f205778cce579c51799": {
   "number": 788,
   "title": "[引擎日志][v8.1.4] HONOR PTP-AN60（手动上传）",
-  "count": 35
+  "count": 37
  },
  "a785c170735cf42f5d8002fcc6ef9c31c0e23b54": {
   "number": 787,
@@ -1147,7 +1147,7 @@
  "0d26e04054da07d99cdce85ab682201ee730b7e1": {
   "number": 66,
   "title": "[引擎日志][v5.2.0] Redmi 25060RK16C（手动上传）",
-  "count": 28
+  "count": 30
  },
  "5f8fc74060aba325d3e426028210fcf63afc6ff0": {
   "number": 112,
@@ -1232,7 +1232,7 @@
  "b8f1f7188bfd7d86f9a5b3f52af840ed685476a0": {
   "number": 471,
   "title": "[引擎日志][v8.1.5] OnePlus PHK110（手动上传）",
-  "count": 48
+  "count": 55
  },
  "0bcf20f6286abb4c6781b08b48be57a0996d82fe": {
   "number": 467,
@@ -1292,7 +1292,7 @@
  "25593f17198612f2efd7e88001ce79da3d8902f1": {
   "number": 437,
   "title": "[引擎日志][v8.1.3] Redmi 23013RK75C（手动上传）",
-  "count": 5
+  "count": 7
  },
  "11602e47efcef3b2d5cb60b8aaeba64a0a805b69": {
   "number": 436,
@@ -1342,7 +1342,7 @@
  "5071717e0aab8dea7b720638f00116ed323b1950": {
   "number": 395,
   "title": "[引擎日志][v8.1.3] HUAWEI ALN-AL00（手动上传）",
-  "count": 2
+  "count": 3
  },
  "367e7306e11643f94e65eb8b98bad657cbbbd7cb": {
   "number": 393,
@@ -2497,7 +2497,7 @@
  "d6e96ab09fd5330823e8f405fa2077ffc7bc609e": {
   "number": 1893,
   "title": "[引擎日志][v2.1.0] HUAWEI BRA-AL00（手动上传）",
-  "count": 2
+  "count": 6
  },
  "d0c1546646dce3866fec910f50bcd0e2f7318d45": {
   "number": 1866,
@@ -2507,7 +2507,7 @@
  "745413c794bc040036ed897d2d6e32986e671ac1": {
   "number": 1891,
   "title": "[引擎日志][v8.2.10] HONOR BRT-AN00（手动上传）",
-  "count": 3
+  "count": 4
  },
  "4383bff522d34f56580f7918367993ad9271629e": {
   "number": 2024,
@@ -2642,7 +2642,7 @@
  "e798717023ea1b3c237f70656a9164324794d7e5": {
   "number": 1927,
   "title": "[引擎日志][v8.1.3] Xiaomi 25113PN0EC（手动上传）",
-  "count": 5
+  "count": 6
  },
  "a0ae8556eb4e2dc4347000a0737729cab55f7c6a": {
   "number": 1926,
@@ -2777,7 +2777,7 @@
  "a1247cfe8c430570ec0500815a6efe461d2d394f": {
   "number": 1854,
   "title": "[引擎日志][v8.2.10] Redmi 2407FRK8EC（手动上传）",
-  "count": 2
+  "count": 3
  },
  "c776f3043b1e540db5a7a8d21321246d2b889067": {
   "number": 1836,
@@ -2952,7 +2952,7 @@
  "5164a34c1f327592f092ea9a3e0d95a151ed94d8": {
   "number": 1723,
   "title": "[引擎日志][v8.2.7] Redmi 23049RAD8C（手动上传）",
-  "count": 1
+  "count": 3
  },
  "9180211fbc7e429dba65a13d546a34c0707eb198": {
   "number": 1695,
@@ -3187,7 +3187,7 @@
  "45c20cbf476828ef3a73efcaec846a2a66e00bf4": {
   "number": 2170,
   "title": "[引擎日志][v2.1.10] vivo V2458A（手动上传）",
-  "count": 3
+  "count": 5
  },
  "8914a1e603f6d20ae790eb6cb5e0806d7a51b0fa": {
   "number": 1492,
@@ -3227,17 +3227,17 @@
  "6e4114dce4adc62a339219ec4a8c6057408cfff6": {
   "number": 2166,
   "title": "[意见反馈][v2.1.10] 功能建议 · 功能建议·aweme（vivo V2307A）",
-  "count": 2
+  "count": 3
  },
  "0996fc5775ec6ccf3642d272eadb8128cba0370c": {
   "number": 2165,
   "title": "[意见反馈][v2.1.9] 广告没跳过 · 朋友圈广告没有跳过（Redmi 23049RAD8C）",
-  "count": 2
+  "count": 3
  },
  "5d23f3dca3e0cc3053c8af09cf079479665275c0": {
   "number": 2164,
   "title": "[意见反馈][v2.1.10] 跳过太慢 · 大麦跳过太慢（vivo V2505A）",
-  "count": 2
+  "count": 3
  },
  "cf415d45a37c2b0c0211dee0d10e646ca8c5cee2": {
   "number": 2163,
@@ -3272,12 +3272,12 @@
  "fe78cf01533e31c0e3e473f97b74efb6a0a6f5be": {
   "number": 2182,
   "title": "[意见反馈][v2.1.13] 功能建议 · 快照小按钮识别不出（Xiaomi 23127PN0CC）",
-  "count": 1
+  "count": 2
  },
  "a3b31a615f8cb3c5411b3f07db8e717424ea7ab4": {
   "number": 2178,
   "title": "[意见反馈][v2.1.10] 功能建议 · 出一个快照点那个按钮自动生成，有些×匹配不到（Xiaomi 23127PN0CC）",
-  "count": 1
+  "count": 2
  },
  "fa2552b8cbf8bde436a55fe7cc47048f62064ca8": {
   "number": 2181,
@@ -3297,6 +3297,26 @@
  "7be6f60a942d1245527bff35ac3217b92462479e": {
   "number": 2187,
   "title": "[意见反馈][v2.1.13] 功能建议 · 拍照识别后能否把文字提取改成图片识别？（vivo V2324A）",
+  "count": 2
+ },
+ "9e22ef13292a33c6858f6693511d62e18bd947a2": {
+  "number": 2192,
+  "title": "[引擎日志][v2.1.13] vivo V2366HA（手动上传）",
+  "count": 2
+ },
+ "a50c97d9caa93d8120b5b218a429389115b05677": {
+  "number": 2196,
+  "title": "[意见反馈][v2.1.13] 功能建议 · 快照怎么没有删除选项这样没用快照删不掉（vivo V2338A）",
+  "count": 1
+ },
+ "9e0b611c250914d5b171bf9d47e8b5cbda291241": {
+  "number": 2195,
+  "title": "[意见反馈][v2.1.13] 其他 · 可以让跳过通知变成可自定义吗  做小一点 这样可以改成格言之类的（vivo V2338A）",
+  "count": 1
+ },
+ "10448a29d5fe7c5bed4a22a15467a7805613717b": {
+  "number": 2191,
+  "title": "[引擎日志][v2.1.13] Redmi 22127RK46C（手动上传）",
   "count": 1
  }
 }
