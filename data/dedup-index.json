@@ -827,7 +827,7 @@
  "e23bdc54181bab83d4e77dcbd5cd60203159531a": {
   "number": 599,
   "title": "[引擎日志][v8.1.3] vivo V2118A（手动上传）",
-  "count": 2
+  "count": 3
  },
  "060bfee9010398150006799b5fa3919a41498111": {
   "number": 598,
@@ -1232,7 +1232,7 @@
  "b8f1f7188bfd7d86f9a5b3f52af840ed685476a0": {
   "number": 471,
   "title": "[引擎日志][v8.1.5] OnePlus PHK110（手动上传）",
-  "count": 46
+  "count": 48
  },
  "0bcf20f6286abb4c6781b08b48be57a0996d82fe": {
   "number": 467,
@@ -2507,7 +2507,7 @@
  "745413c794bc040036ed897d2d6e32986e671ac1": {
   "number": 1891,
   "title": "[引擎日志][v8.2.10] HONOR BRT-AN00（手动上传）",
-  "count": 2
+  "count": 3
  },
  "4383bff522d34f56580f7918367993ad9271629e": {
   "number": 2024,
@@ -3267,7 +3267,7 @@
  "a169147a590ed4e579a520c76730a618da34c31c": {
   "number": 2183,
   "title": "[引擎日志][v2.1.13] samsung SM-G9860（手动上传）",
-  "count": 1
+  "count": 2
  },
  "fe78cf01533e31c0e3e473f97b74efb6a0a6f5be": {
   "number": 2182,
@@ -3287,6 +3287,16 @@
  "79cec36b8a303a498ab7fd8112fb08fdfb06d541": {
   "number": 2180,
   "title": "TOKEN_PROBE_v2.1.13_RELEASE_GATE",
+  "count": 1
+ },
+ "702f969ea4ef16c534656fadc41b04fb3ef065fa": {
+  "number": 2188,
+  "title": "[引擎日志][v2.1.10] OPPO PLG110（72小时自动 · 设备 ad64f17a）",
+  "count": 1
+ },
+ "7be6f60a942d1245527bff35ac3217b92462479e": {
+  "number": 2187,
+  "title": "[意见反馈][v2.1.13] 功能建议 · 拍照识别后能否把文字提取改成图片识别？（vivo V2324A）",
   "count": 1
  }
 }
