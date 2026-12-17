@@ -392,7 +392,7 @@
  "c26ebcd1a3c37b5bdbabf60fef5fe44889492dab": {
   "number": 742,
   "title": "[引擎日志][v8.1.2] vivo V2505A（手动上传）",
-  "count": 45
+  "count": 46
  },
  "e48b51ca2a70309a2d6bf5e30399239646038774": {
   "number": 741,
@@ -802,7 +802,7 @@
  "8088920d6d81d7f1d43770a2691315b79f8f14ec": {
   "number": 608,
   "title": "[引擎日志][v8.1.4] Xiaomi MI CC 9（手动上传）",
-  "count": 10
+  "count": 11
  },
  "154332b997dc82c91999427eaa482787c2f3ed61": {
   "number": 606,
@@ -1177,7 +1177,7 @@
  "9a170eddca61d94c2360d94059d4361fff655ff6": {
   "number": 117,
   "title": "[引擎日志][v7.15.13] OnePlus PJZ110（手动上传）",
-  "count": 8
+  "count": 9
  },
  "94b9a8f4743ce527ec94eb5ef5d4705e456f65f1": {
   "number": 132,
@@ -1782,7 +1782,7 @@
  "7b15093e77795ae6528fdbcdc2cadf7d3eb269aa": {
   "number": 823,
   "title": "[引擎日志][v8.1.4] OnePlus PLK110（手动上传）",
-  "count": 6
+  "count": 7
  },
  "bb3e7f718eeba9c4d91dc08318c91c0e4802b392": {
   "number": 821,
@@ -2062,12 +2062,12 @@
  "593b17d95df42161506e791aa4f93b257911b452": {
   "number": 1096,
   "title": "[引擎日志][v8.1.4] Xiaomi 23116PN5BC（手动上传）",
-  "count": 14
+  "count": 15
  },
  "11367627029979f69dbcb90b5dd4ec43cb023e06": {
   "number": 1129,
   "title": "[引擎日志][v8.1.4] vivo V2337A（手动上传）",
-  "count": 9
+  "count": 11
  },
  "82d851518dfaa0cf39a064e7e43f6a51f8f53d3e": {
   "number": 1085,
@@ -3712,7 +3712,7 @@
  "88261a37f66d4ac35ee58c97b350df13e0e9c354": {
   "number": 2435,
   "title": "[引擎日志][v2.1.28] HONOR PTP-AN70（手动上传）",
-  "count": 44
+  "count": 45
  },
  "6d347ec5af26458cb6d6aeadfe222b9e05c54f8c": {
   "number": 2434,
@@ -4382,7 +4382,7 @@
  "44f252cb44f239fad2623c6af36d73aeb89beb62": {
   "number": 2882,
   "title": "[意见反馈][v2.1.42] 广告没跳过 · 微信（HONOR PTP-AN70）",
-  "count": 2
+  "count": 3
  },
  "9331b2b9e780231429f0dbc872a0b4c081313ab3": {
   "number": 2881,
@@ -4422,7 +4422,7 @@
  "3e87d5c75722db26159180e7d480f548fe7ba33d": {
   "number": 2936,
   "title": "[意见反馈][v2.1.43] 功能建议 · 功能建议反馈（vivo V2408A）",
-  "count": 1
+  "count": 2
  },
  "8a913dadccf389ca427b87ecd996612de71d31e2": {
   "number": 2915,
@@ -4442,7 +4442,7 @@
  "6372c2d33dfd3f8870382ff91b198deebc023eff": {
   "number": 2927,
   "title": "[意见反馈][v2.1.43] 其他 · 自定义规则说快照后点击要点击的位置会生成规则，快照后会跳转到卫士没有办法再去点，（vivo V2338A）",
-  "count": 1
+  "count": 2
  },
  "aaadeb95787c0c821ba7d9259aa41e607a210e72": {
   "number": 2925,
@@ -4457,11 +4457,21 @@
  "f39cf57cfcc11194449c44cf659ab733bd95559d": {
   "number": 2921,
   "title": "[意见反馈][v2.1.42] 广告没跳过 · 酷安，豆瓣，跳广告失败（Xiaomi 23127PN0CC）",
-  "count": 1
+  "count": 2
  },
  "f2c799a494834fbad924d853f24cfc11052a347a": {
   "number": 2920,
   "title": "[引擎日志][v2.1.42] Xiaomi 24031PN0DC（72小时自动 · 设备 7a3436d7）",
+  "count": 1
+ },
+ "6c5889f2f1cc7084e9683edf5c1589be9e10d47d": {
+  "number": 2956,
+  "title": "[引擎日志][v2.1.43] Redmi 2604FRK1EC（72小时自动 · 设备 d0c3a871）",
+  "count": 1
+ },
+ "994c588a9a1fac1adc4c5ceea80a3c9d11fac147": {
+  "number": 2954,
+  "title": "[意见反馈][v2.1.43] 更新下载问题 · 更新没反应（Xiaomi 23116PN5BC）",
   "count": 1
  }
 }
