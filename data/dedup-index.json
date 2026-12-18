@@ -2062,7 +2062,7 @@
  "593b17d95df42161506e791aa4f93b257911b452": {
   "number": 1096,
   "title": "[引擎日志][v8.1.4] Xiaomi 23116PN5BC（手动上传）",
-  "count": 20
+  "count": 21
  },
  "11367627029979f69dbcb90b5dd4ec43cb023e06": {
   "number": 1129,
@@ -4687,7 +4687,7 @@
  "0849231f81c808e54e14a2f834b302d187feeb76": {
   "number": 3119,
   "title": "[意见反馈][v2.1.47] 广告没跳过 · 这次是朋友圈广告订阅规则开启了没用（Xiaomi 2410DPN6CC）",
-  "count": 1
+  "count": 2
  },
  "9afd23b890e60f1cb848c9c1563a1e7a274dd758": {
   "number": 3114,
@@ -4717,6 +4717,16 @@
  "2b2f34104f8e70cf8f4608e0ed30af738a65d15a": {
   "number": 3101,
   "title": "[引擎日志][v2.1.25] Redmi 24117RK2CC（72小时自动 · 设备 53950d12）",
+  "count": 1
+ },
+ "b75753b47cd28e75d0eab6f8c6f67f12e7b86b3f": {
+  "number": 3122,
+  "title": "[引擎日志][v2.1.45] OPPO PGAM10（72小时自动 · 设备 ceb059de）",
+  "count": 1
+ },
+ "6c32088362de973948dceaae90f36cef9332e7a7": {
+  "number": 3120,
+  "title": "[意见反馈][v2.1.47] 广告没跳过 · 广告没跳过·oopz（Xiaomi M261DB）",
   "count": 1
  }
 }
