@@ -1072,7 +1072,7 @@
  "1902ba2a01a290c047d8c70b2bbf0b20828d7d33": {
   "number": 494,
   "title": "[引擎日志][v8.1.5] vivo V2405A（手动上传）",
-  "count": 12
+  "count": 14
  },
  "0ddcb9859fef0f8eaa1719a0bff2ff391cd5ab8c": {
   "number": 492,
@@ -1147,7 +1147,7 @@
  "0d26e04054da07d99cdce85ab682201ee730b7e1": {
   "number": 66,
   "title": "[引擎日志][v5.2.0] Redmi 25060RK16C（手动上传）",
-  "count": 63
+  "count": 64
  },
  "5f8fc74060aba325d3e426028210fcf63afc6ff0": {
   "number": 112,
@@ -1367,7 +1367,7 @@
  "3fd6559c1b76b3a3e83914a33931ef11541e98fa": {
   "number": 382,
   "title": "[引擎日志][v8.1.3] Redmi M098FE（手动上传）",
-  "count": 29
+  "count": 31
  },
  "673982f1d853613a6ebd88a94585b282770b6495": {
   "number": 381,
@@ -1377,7 +1377,7 @@
  "e3e74470fffd028c080c0c62c5139ae5f6567cc5": {
   "number": 380,
   "title": "[引擎日志][v8.1.3] Redmi 2602BRT18C（手动上传）",
-  "count": 16
+  "count": 17
  },
  "0e6ac36e2e741646b51008bfa6d16f32e547407b": {
   "number": 372,
@@ -1407,12 +1407,12 @@
  "5a523d850d1edbe217d493b30b8576e85d0ce71a": {
   "number": 344,
   "title": "[引擎日志][v8.1.3] vivo V2573A（手动上传）",
-  "count": 12
+  "count": 13
  },
  "b4413f595248f85d6d3199575d46963ab890c072": {
   "number": 340,
   "title": "[引擎日志][v8.1.3] vivo V2408A（手动上传）",
-  "count": 40
+  "count": 42
  },
  "e5dc342da85c2a8c7c76d5589b95cf2dad89f1c2": {
   "number": 338,
@@ -1422,7 +1422,7 @@
  "43062313116d1e06f2dd2b1776417213f8555412": {
   "number": 332,
   "title": "[引擎日志][v8.1.3] vivo V2403A（手动上传）",
-  "count": 4
+  "count": 6
  },
  "00b440ccc64c8132a22f189a33395c20ba404b2d": {
   "number": 319,
@@ -1472,7 +1472,7 @@
  "c220e186726d9be7c55de22762ef5f1b664b90f6": {
   "number": 275,
   "title": "[引擎日志][v8.1.3] Xiaomi 23127PN0CC（手动上传）",
-  "count": 52
+  "count": 53
  },
  "01f26e392066a8b1551cd7953646ab27fab3cf77": {
   "number": 272,
@@ -3572,7 +3572,7 @@
  "08d958bfda2a8c03d20fd37a0b445e840e25243f": {
   "number": 2360,
   "title": "[引擎日志][v2.1.19] OPPO PKB110（手动上传）",
-  "count": 16
+  "count": 17
  },
  "610c22f845a3af6f4449ec4371c2268caecf2ba1": {
   "number": 2355,
@@ -3697,7 +3697,7 @@
  "81377bd4619e5f8a80b320349a81b675533a3037": {
   "number": 2379,
   "title": "[引擎日志][v2.1.20] Redmi M332BF（手动上传）",
-  "count": 14
+  "count": 15
  },
  "d95b222faf9ad7c17434d84880fa8caf6246fef9": {
   "number": 2376,
@@ -3782,7 +3782,7 @@
  "f8762181a6137cea85155c9bd7c6e07534d9d1b6": {
   "number": 2464,
   "title": "[引擎日志][v2.1.30] HONOR LDY-AN00（手动上传）",
-  "count": 5
+  "count": 6
  },
  "2275b615b67e839fadf392c1d33cc0d3004e90c9": {
   "number": 2461,
@@ -3792,7 +3792,7 @@
  "d63c8ccefbe708c16b15f5bacf23a0e9bd455718": {
   "number": 2460,
   "title": "[引擎日志][v2.1.28] HONOR BKQ-AN10（手动上传）",
-  "count": 7
+  "count": 8
  },
  "36f13c50ce9a9f4a02fc0adb91c19362219211e9": {
   "number": 2449,
@@ -3847,7 +3847,7 @@
  "2628121fe1f6b578b1c00efac9c4288ebbad2320": {
   "number": 2485,
   "title": "[引擎日志][v2.1.21] HONOR MAA-AN10（手动上传）",
-  "count": 1
+  "count": 2
  },
  "d364bba3899d9cb5f210f777dbcd4aefb291590f": {
   "number": 2568,
@@ -3932,7 +3932,7 @@
  "3f3c061425e5dd3fa8464f31b9d7e95e39a2fbcd": {
   "number": 2615,
   "title": "[引擎日志][v2.1.32] Redmi 25060RK16C（72小时自动 · 设备 393e3fd5）",
-  "count": 1
+  "count": 2
  },
  "8b91d2b1e9a19ec345343fade9e1c117dec7704d": {
   "number": 2614,
@@ -4112,7 +4112,7 @@
  "7ef23c041961ed4e26aff1318c6e3332da4430f7": {
   "number": 2732,
   "title": "[引擎日志][v2.1.37] samsung SM-S9380（手动上传）",
-  "count": 14
+  "count": 15
  },
  "aebf72a3e7491c12af1f81d004397f60abb25303": {
   "number": 2743,
@@ -4162,7 +4162,7 @@
  "a1066dd18be16485f8606a8992cba96caf4ece1c": {
   "number": 2816,
   "title": "[意见反馈][v2.1.39] 跳过太慢 · 跳过太慢·pinduoduo（Xiaomi 2509FPN0BC）",
-  "count": 1
+  "count": 2
  },
  "213ae580aaadfde6527d64c312e40071faa162d9": {
   "number": 2798,
@@ -4202,7 +4202,7 @@
  "907af167de703014b3f0918f50666fa997d9d552": {
   "number": 2787,
   "title": "[意见反馈][v2.1.39] 广告没跳过 · 重进酷安无法跳过的确是开屏卫士后台反应慢了 这个有办法解决吗（vivo V2338A）",
-  "count": 1
+  "count": 2
  },
  "59eecf66792386472cd750dfcaf9e9322e3aad5d": {
   "number": 2783,
@@ -4237,7 +4237,7 @@
  "0089af2f7b0175f0ede9bbc13755112fec809661": {
   "number": 2755,
   "title": "[意见反馈][v2.1.39] 误触误跳 · 误触误跳·pinduoduo（HUAWEI PLA-AL10）",
-  "count": 1
+  "count": 2
  },
  "ab84e3399812fbd093aa25225a4fda1bc6c140d4": {
   "number": 2752,
@@ -4252,7 +4252,7 @@
  "3e2176c1362efc952f94b7f7f130e170d606d510": {
   "number": 2747,
   "title": "[意见反馈][v2.1.39] 广告没跳过 · 广告没跳过·蕃茄小说（HONOR PPG-AN00）",
-  "count": 1
+  "count": 2
  },
  "83ceb785616ed17383a0b28bf3a4ef829e8c4f4f": {
   "number": 2745,
@@ -4307,7 +4307,7 @@
  "fefe0848b53cb0294a89329b14c385373f6507bf": {
   "number": 2823,
   "title": "[意见反馈][v2.1.40] 广告没跳过 · 支付宝（Redmi 2510DRK44C）",
-  "count": 1
+  "count": 2
  },
  "f0a19f8a5093993cbc271396ccc0dd52b00b17cf": {
   "number": 2822,
@@ -4322,12 +4322,12 @@
  "f283d367b13db3aeacf600967f85379a6fc1c6ea": {
   "number": 2818,
   "title": "[引擎日志][v2.1.34] HONOR MEP-AN00（手动上传）",
-  "count": 1
+  "count": 2
  },
  "e325dbf845f0459a82ee0142aff02d79a82426e5": {
   "number": 2817,
   "title": "[意见反馈][v2.1.39] 广告没跳过 · 微信小程序广告无法跳过（Xiaomi 23116PN5BC）",
-  "count": 1
+  "count": 2
  },
  "41d613ddd650c6d11e9dd7d178450c93f719bac0": {
   "number": 2471,
@@ -4337,7 +4337,7 @@
  "5d4e5ec9133a72a47a00a7551d1ae1cb3f265d98": {
   "number": 2904,
   "title": "[意见反馈][v2.1.42] 功能建议 · 功能建议反馈（vivo V2338A）",
-  "count": 3
+  "count": 4
  },
  "967c27afddd8788d0d8acf266adc2c522a00cd9e": {
   "number": 2902,
@@ -4457,7 +4457,7 @@
  "f39cf57cfcc11194449c44cf659ab733bd95559d": {
   "number": 2921,
   "title": "[意见反馈][v2.1.42] 广告没跳过 · 酷安，豆瓣，跳广告失败（Xiaomi 23127PN0CC）",
-  "count": 2
+  "count": 3
  },
  "f2c799a494834fbad924d853f24cfc11052a347a": {
   "number": 2920,
@@ -4472,7 +4472,7 @@
  "994c588a9a1fac1adc4c5ceea80a3c9d11fac147": {
   "number": 2954,
   "title": "[意见反馈][v2.1.43] 更新下载问题 · 更新没反应（Xiaomi 23116PN5BC）",
-  "count": 1
+  "count": 2
  },
  "a5d1b2a55f672b72f3d72e9fb169a1de7dd2d791": {
   "number": 2991,
@@ -4482,12 +4482,12 @@
  "c9cb85774e23983cb2e71bf15ba32ab00d8f53bc": {
   "number": 2986,
   "title": "[意见反馈][v2.1.45] 广告没跳过 · 跳广告的时候会询问是否打开跳转的app（Xiaomi 23127PN0CC）",
-  "count": 1
+  "count": 2
  },
  "4d291925f321f42989990383ebe3b0163067773f": {
   "number": 2985,
   "title": "[意见反馈][v2.1.45] 广告没跳过 · 货拉拉开屏不能跳过（vivo V2403A）",
-  "count": 1
+  "count": 2
  },
  "201abe17116ddd0cdba480bda1c0c44bd0199859": {
   "number": 2984,
@@ -4512,7 +4512,7 @@
  "9ae5e54322a3f1f76e2caf28e0c2ca247a58c2e4": {
   "number": 2978,
   "title": "[意见反馈][v2.1.45] 广告没跳过 · 招商银行白名单也没用（HONOR PNM-AN10）",
-  "count": 1
+  "count": 2
  },
  "0285626eb5340ba71cb9ca928eb7f4eb26270560": {
   "number": 2964,
@@ -4527,12 +4527,12 @@
  "a53cae0d6a8b24e28724684259cf401c54cbb9ed": {
   "number": 2969,
   "title": "[意见反馈][v2.1.44] 广告没跳过 · 微信朋友圈广告中英文都不能跳过（HUAWEI PLA-AL10）",
-  "count": 1
+  "count": 2
  },
  "bc9de768f16b56a80bb1456d7c227c0ca5d1c961": {
   "number": 2967,
   "title": "[意见反馈][v2.1.44] 广告没跳过 · 微信朋友圈广告感觉不识别没有跳过（HUAWEI PLA-AL10）",
-  "count": 1
+  "count": 2
  },
  "20523f9247ddc574ed52031cc3669ce2d9723b0d": {
   "number": 2961,
@@ -4542,17 +4542,17 @@
  "ca524464ebd0c753ed3fc6def36b1e1d3ad915bc": {
   "number": 2972,
   "title": "[意见反馈][v2.1.44] 其他 · 无障碍打不开（realme RMX6688）",
-  "count": 1
+  "count": 2
  },
  "6d0202d48bbf4636a8c018cae65a7344eb8179b1": {
   "number": 3019,
   "title": "[意见反馈][v2.1.45] 广告没跳过 · 广告没跳过·xiachufang（Xiaomi 2210132C）",
-  "count": 1
+  "count": 2
  },
  "ad2193bd1a9af58f1659869bf5f820b5b46b65e0": {
   "number": 3018,
   "title": "[意见反馈][v2.1.45] 其他 · 豆瓣开屏广告，跳广告会直接进入广告app里面（Xiaomi 23127PN0CC）",
-  "count": 1
+  "count": 2
  },
  "436e08d5a812837f8796245909d6f81fcb83368e": {
   "number": 3010,
@@ -4592,7 +4592,7 @@
  "c0a722283735d4647dbca0393d0770e0407faec9": {
   "number": 2993,
   "title": "[意见反馈][v2.1.45] 其他 · 其他反馈（vivo V2282A）",
-  "count": 1
+  "count": 2
  },
  "dc6bcae510a1c16279b0b529f02e2e28d5aa3bd9": {
   "number": 3036,
@@ -4602,21 +4602,46 @@
  "9833dd502b52d622edfedab4a9f7462aff636825": {
   "number": 3030,
   "title": "[意见反馈][v2.1.45] 广告没跳过 · 微信朋友圈广告还是跳过不了（vivo V2408A）",
-  "count": 1
+  "count": 2
  },
  "ccabac5c718b7288a9035c574f9b0bb794ced89f": {
   "number": 3028,
   "title": "[意见反馈][v2.1.45] 其他 · 还是打不开无障碍 也打不开，特权服务也打不开（vivo V2408A）",
-  "count": 1
+  "count": 2
  },
  "081b4d1713ee76d286df57e04d813df529f8eac0": {
   "number": 3024,
   "title": "[意见反馈][v2.1.45] 其他 · 微信问题就不解决了吗？（HONOR WKL-AN20）",
-  "count": 1
+  "count": 2
  },
  "7ac25e2e9e0b5f18ad9eb7114d01843a26010af7": {
   "number": 3045,
   "title": "[引擎日志][v2.1.40] OPPO PMG110（手动上传）",
+  "count": 1
+ },
+ "1d363cb56519db80374f6e7d29cb8e65b6080831": {
+  "number": 3073,
+  "title": "[引擎日志][v2.1.20] Redmi 23113RKC6C（72小时自动 · 设备 1dc93293）",
+  "count": 2
+ },
+ "a278e4742272d268fee6de02f0c51eaa0b612e52": {
+  "number": 3064,
+  "title": "[意见反馈][v2.1.46] 广告没跳过 · 豆瓣app，跳广告失败（Xiaomi 23127PN0CC）",
+  "count": 1
+ },
+ "939b6d185ed73e65f18414dd60504358ee996814": {
+  "number": 3063,
+  "title": "[引擎日志][v2.1.17] Redmi 2604FRK1EC（72小时自动 · 设备 2263cde1）",
+  "count": 1
+ },
+ "bf80097bb4353fbde47d08e20341beba79727b65": {
+  "number": 3059,
+  "title": "[引擎日志][v2.1.20] OPPO PEEM00（手动上传）",
+  "count": 1
+ },
+ "0648deed69c6c7162880a75de614adcfaf01e7e4": {
+  "number": 3052,
+  "title": "[意见反馈][v2.1.45] 广告没跳过 · Appshare无法跳过广告（OPPO PLM110）",
   "count": 1
  }
 }
