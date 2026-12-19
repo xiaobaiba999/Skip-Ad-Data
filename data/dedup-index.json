@@ -587,7 +587,7 @@
  "0716df3a54743c4dc5e85e6e5ac834547dfd5c56": {
   "number": 699,
   "title": "[引擎日志][v8.1.3] HONOR PPG-AN00（手动上传）",
-  "count": 30
+  "count": 31
  },
  "4fa3e46ba71be67dd2829cd9dfa1bee50695100a": {
   "number": 696,
@@ -1072,7 +1072,7 @@
  "1902ba2a01a290c047d8c70b2bbf0b20828d7d33": {
   "number": 494,
   "title": "[引擎日志][v8.1.5] vivo V2405A（手动上传）",
-  "count": 16
+  "count": 17
  },
  "0ddcb9859fef0f8eaa1719a0bff2ff391cd5ab8c": {
   "number": 492,
@@ -1412,7 +1412,7 @@
  "b4413f595248f85d6d3199575d46963ab890c072": {
   "number": 340,
   "title": "[引擎日志][v8.1.3] vivo V2408A（手动上传）",
-  "count": 45
+  "count": 47
  },
  "e5dc342da85c2a8c7c76d5589b95cf2dad89f1c2": {
   "number": 338,
@@ -1497,7 +1497,7 @@
  "0a5382f698174df4d94d9bc26706e334a00962ff": {
   "number": 240,
   "title": "[引擎日志][v8.1.2] vivo V2454A（手动上传）",
-  "count": 18
+  "count": 19
  },
  "514665524dc132ed0fcf7fb9dc0d3c096d6f89eb": {
   "number": 232,
@@ -3362,7 +3362,7 @@
  "9ba89aa260a8982245f96003716878c826be2fdc": {
   "number": 2225,
   "title": "[引擎日志][v2.1.16] nubia NX789J（手动上传）",
-  "count": 10
+  "count": 11
  },
  "86ef24cd181bdbcc798012867b482882fbd91cc3": {
   "number": 2224,
@@ -3702,7 +3702,7 @@
  "d95b222faf9ad7c17434d84880fa8caf6246fef9": {
   "number": 2376,
   "title": "[引擎日志][v2.1.22] HONOR PTP-AN70（72小时自动 · 设备 942cc0f7）",
-  "count": 6
+  "count": 7
  },
  "6c18627f2cbfb4be7b9d709074f5f80cf7ba3f84": {
   "number": 2374,
@@ -3907,7 +3907,7 @@
  "e74cd492c13df0f93b46464627e6b4300e8d2d5d": {
   "number": 2521,
   "title": "[引擎日志][v2.1.27] vivo V2352A（手动上传）",
-  "count": 4
+  "count": 5
  },
  "4bcc96d5449f897823e37e6b869b726a8da0d5c3": {
   "number": 2583,
@@ -4312,7 +4312,7 @@
  "f0a19f8a5093993cbc271396ccc0dd52b00b17cf": {
   "number": 2822,
   "title": "[引擎日志][v2.1.40] vivo V2352GA（手动上传）",
-  "count": 5
+  "count": 7
  },
  "34fa7107ab27549f29caa507c76008f9b98d8459": {
   "number": 2820,
@@ -4722,11 +4722,26 @@
  "b75753b47cd28e75d0eab6f8c6f67f12e7b86b3f": {
   "number": 3122,
   "title": "[引擎日志][v2.1.45] OPPO PGAM10（72小时自动 · 设备 ceb059de）",
-  "count": 1
+  "count": 2
  },
  "6c32088362de973948dceaae90f36cef9332e7a7": {
   "number": 3120,
   "title": "[意见反馈][v2.1.47] 广告没跳过 · 广告没跳过·oopz（Xiaomi M261DB）",
   "count": 1
+ },
+ "ea60c20003b821512546929a91521a2983b49288": {
+  "number": 3137,
+  "title": "[引擎日志][v2.1.47] vivo V2520A（手动上传）",
+  "count": 1
+ },
+ "6ba82bee4328951d1bc12bc8234e82e516c76969": {
+  "number": 3136,
+  "title": "[引擎日志][v2.1.20] OPPO PKQ110（手动上传）",
+  "count": 2
+ },
+ "d0354f815216589a2e43b89ff51122838799ecf5": {
+  "number": 3133,
+  "title": "[引擎日志][v2.1.32] Redmi 25102RKBEC（72小时自动 · 设备 d93f263a）",
+  "count": 2
  }
 }
