@@ -1492,7 +1492,7 @@
  "7ab37393123d912a459073c67b5516e89e9cb36d": {
   "number": 249,
   "title": "[引擎日志][v8.1.2] Redmi 24122RKC7C（手动上传）",
-  "count": 4
+  "count": 5
  },
  "0a5382f698174df4d94d9bc26706e334a00962ff": {
   "number": 240,
@@ -3857,7 +3857,7 @@
  "cb1a00f5e7f129abe5448d907619f55d90f0fc36": {
   "number": 2565,
   "title": "[引擎日志][v2.1.32] Redmi 23013RK75C（72小时自动 · 设备 ea233963）",
-  "count": 4
+  "count": 5
  },
  "3b330eae4ae6ffa70169aff15970c8c2856131a2": {
   "number": 2559,
@@ -4932,6 +4932,21 @@
  "12d7904655d21f60b00b36fdd0657ae37b2c0d17": {
   "number": 3295,
   "title": "[引擎日志][v2.1.47] HONOR RMO-AN00（手动上传）",
+  "count": 1
+ },
+ "c01fccdccdc108b86d5def5fcc429d8fa73b4036": {
+  "number": 3318,
+  "title": "[引擎日志][v2.1.47] nubia NX712J（手动上传）",
+  "count": 1
+ },
+ "9a69500085dff7e714e1e51538e6a20073298189": {
+  "number": 3316,
+  "title": "[引擎日志][v2.1.47] vivo V2238A（手动上传）",
+  "count": 1
+ },
+ "a82d81703cf05e069a1e6640fe291af7e7621130": {
+  "number": 3315,
+  "title": "[引擎日志][v2.1.47] OnePlus PJE110（手动上传）",
   "count": 1
  }
 }
