@@ -392,7 +392,7 @@
  "c26ebcd1a3c37b5bdbabf60fef5fe44889492dab": {
   "number": 742,
   "title": "[引擎日志][v8.1.2] vivo V2505A（手动上传）",
-  "count": 47
+  "count": 50
  },
  "e48b51ca2a70309a2d6bf5e30399239646038774": {
   "number": 741,
@@ -1367,7 +1367,7 @@
  "3fd6559c1b76b3a3e83914a33931ef11541e98fa": {
   "number": 382,
   "title": "[引擎日志][v8.1.3] Redmi M098FE（手动上传）",
-  "count": 39
+  "count": 40
  },
  "673982f1d853613a6ebd88a94585b282770b6495": {
   "number": 381,
@@ -1492,7 +1492,7 @@
  "7ab37393123d912a459073c67b5516e89e9cb36d": {
   "number": 249,
   "title": "[引擎日志][v8.1.2] Redmi 24122RKC7C（手动上传）",
-  "count": 3
+  "count": 4
  },
  "0a5382f698174df4d94d9bc26706e334a00962ff": {
   "number": 240,
@@ -1932,7 +1932,7 @@
  "a0043545851dafd5fe09b77b7de4cea7698e848f": {
   "number": 969,
   "title": "[引擎日志][v8.2.1] realme RMX6688（手动上传）",
-  "count": 21
+  "count": 22
  },
  "bf3732ecd0497a36c9fdf8ffea65cb68e5ba77ee": {
   "number": 964,
@@ -2427,7 +2427,7 @@
  "1385cac43524a8fccf3f58e71336090cd15ce586": {
   "number": 2090,
   "title": "[引擎日志][v8.3.0] HONOR MLY-AN00（手动上传）",
-  "count": 18
+  "count": 19
  },
  "71458787775dd5a0cd6d42362161c534a234a99c": {
   "number": 2087,
@@ -3507,7 +3507,7 @@
  "bbaee3f1201f69a49c726a8ae5e8260baf08647f": {
   "number": 2312,
   "title": "[引擎日志][v2.1.19] vivo V2338A（手动上传）",
-  "count": 3
+  "count": 4
  },
  "8c0afb0eb19b795e303e1540fce2d3a2da782716": {
   "number": 2307,
@@ -3782,7 +3782,7 @@
  "f8762181a6137cea85155c9bd7c6e07534d9d1b6": {
   "number": 2464,
   "title": "[引擎日志][v2.1.30] HONOR LDY-AN00（手动上传）",
-  "count": 11
+  "count": 14
  },
  "2275b615b67e839fadf392c1d33cc0d3004e90c9": {
   "number": 2461,
@@ -3887,7 +3887,7 @@
  "3b0eceea60a2e446640d559f4e43053bc65a15f3": {
   "number": 2540,
   "title": "[引擎日志][v2.1.20] vivo V2410A（手动上传）",
-  "count": 5
+  "count": 7
  },
  "7eb32d2ece2f82b59374b24564688e0de92e9529": {
   "number": 2535,
@@ -4177,7 +4177,7 @@
  "212bc70d3d3fe9dbd586a3f45f71387240bc3c1e": {
   "number": 2759,
   "title": "[引擎日志][v2.1.39] Xiaomi M261DB（手动上传）",
-  "count": 2
+  "count": 3
  },
  "36981e22dd1847f8f3b34cc506c044f967adc500": {
   "number": 2812,
@@ -4877,7 +4877,7 @@
  "a0cd6e1814e5bc33b7342179b67f9f688502ea9d": {
   "number": 3293,
   "title": "[引擎日志][v2.1.20] Redmi 2510DRK44C（72小时自动 · 设备 65aa8601）",
-  "count": 1
+  "count": 2
  },
  "ae092515997219d8c4c751058ae2ce7b55b40d90": {
   "number": 3290,
@@ -4907,6 +4907,31 @@
  "03051cf0259bd5de434b7065011cbb0be91d1738": {
   "number": 3279,
   "title": "[引擎日志][v2.1.47] vivo V2502A（72小时自动 · 设备 ce7bec87）",
+  "count": 1
+ },
+ "5eec1855a616ee5d498d972b1f317ce447337b73": {
+  "number": 3313,
+  "title": "[引擎日志][v2.1.47] vivo V2551A（手动上传）",
+  "count": 1
+ },
+ "830abf76790c94776553d0903014ff39b4c0ca8c": {
+  "number": 3309,
+  "title": "[引擎日志][v2.1.47] HUAWEI ABR-AL60（手动上传）",
+  "count": 1
+ },
+ "aeb33913cce894e216e3d3f8788b60d27b4c0bcc": {
+  "number": 3308,
+  "title": "[引擎日志][v2.1.47] Redmi M2104K10AC（手动上传）",
+  "count": 1
+ },
+ "6143d61253ea02b2170b1bdf797821dc26641559": {
+  "number": 3298,
+  "title": "[引擎日志][v2.1.20] WIKO BAL-AN20（手动上传）",
+  "count": 3
+ },
+ "12d7904655d21f60b00b36fdd0657ae37b2c0d17": {
+  "number": 3295,
+  "title": "[引擎日志][v2.1.47] HONOR RMO-AN00（手动上传）",
   "count": 1
  }
 }
