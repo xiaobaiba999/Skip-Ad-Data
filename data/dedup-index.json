@@ -1497,7 +1497,7 @@
  "0a5382f698174df4d94d9bc26706e334a00962ff": {
   "number": 240,
   "title": "[引擎日志][v8.1.2] vivo V2454A（手动上传）",
-  "count": 22
+  "count": 23
  },
  "514665524dc132ed0fcf7fb9dc0d3c096d6f89eb": {
   "number": 232,
@@ -3592,7 +3592,7 @@
  "92b381f9c70dd0e0888770e414f948634045c362": {
   "number": 2346,
   "title": "[引擎日志][v2.1.17] HONOR TNA-AN00（手动上传）",
-  "count": 8
+  "count": 9
  },
  "8d7e4117a64eae8b36ca620236457dacfe857e5e": {
   "number": 2344,
@@ -4947,7 +4947,7 @@
  "a82d81703cf05e069a1e6640fe291af7e7621130": {
   "number": 3315,
   "title": "[引擎日志][v2.1.47] OnePlus PJE110（手动上传）",
-  "count": 1
+  "count": 2
  },
  "afb65af3144fbf91475d01bb4406bfcea1c12e7c": {
   "number": 3321,
@@ -5072,7 +5072,7 @@
  "db784d548576504882ddb68ea16da90a4129a149": {
   "number": 3464,
   "title": "[引擎日志][v2.1.49] HUAWEI CHZ-AL00（手动上传）",
-  "count": 2
+  "count": 3
  },
  "6c8606fe45c1871809ec23ee31b30e27b9949e1e": {
   "number": 3460,
@@ -5127,6 +5127,16 @@
  "24a56a7f97a61e67f1363b761b6b529af2ee25b3": {
   "number": 3430,
   "title": "[引擎日志][v2.1.47] Redmi M098FE（72小时自动 · 设备 931293a9）",
+  "count": 1
+ },
+ "07ef00fc8d6b3c794513011dfef80ea6a47a45e9": {
+  "number": 3468,
+  "title": "[引擎日志][v2.1.49] Redmi M511CD（手动上传）",
+  "count": 1
+ },
+ "b2c91fafa015b7cd5a5628b67d27dea89374cac4": {
+  "number": 3466,
+  "title": "[引擎日志][v2.1.47] Xiaomi 2509FPN0BC（72小时自动 · 设备 8f713cb7）",
   "count": 1
  }
 }
