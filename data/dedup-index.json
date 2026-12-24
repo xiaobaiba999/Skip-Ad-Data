@@ -487,7 +487,7 @@
  "6582bb22832fb4fd6a31d88a3d87b33bba81ea2e": {
   "number": 722,
   "title": "[引擎日志][v8.1.9] Redmi 23113RKC6C（手动上传）",
-  "count": 32
+  "count": 35
  },
  "c5b679765d11a7478e96434c6554ea3cfe8fada4": {
   "number": 721,
@@ -752,7 +752,7 @@
  "fc501592834d08fba95c6b82a23ace94e3c7417a": {
   "number": 640,
   "title": "[引擎日志][v8.1.4] samsung SM-S9280（手动上传）",
-  "count": 4
+  "count": 5
  },
  "ec486870111fd5544451e76da27177e4b72c0e5d": {
   "number": 631,
@@ -852,7 +852,7 @@
  "06b45daa1eafb100181329037927a7d49105aaab": {
   "number": 594,
   "title": "[引擎日志][v8.1.3] HUAWEI JER-AN10（手动上传）",
-  "count": 4
+  "count": 5
  },
  "69eb725baa0c996eafe0466ce64a41b87f025854": {
   "number": 593,
@@ -1137,7 +1137,7 @@
  "9a53f00ca2c64ae64cfe5c5bed426dcb82723307": {
   "number": 216,
   "title": "[引擎日志][v8.1.2] meizu MEIZU 21（手动上传）",
-  "count": 7
+  "count": 8
  },
  "299f5578dccf9ae0a4e0e51c223d015941edc51b": {
   "number": 215,
@@ -1232,7 +1232,7 @@
  "b8f1f7188bfd7d86f9a5b3f52af840ed685476a0": {
   "number": 471,
   "title": "[引擎日志][v8.1.5] OnePlus PHK110（手动上传）",
-  "count": 82
+  "count": 83
  },
  "0bcf20f6286abb4c6781b08b48be57a0996d82fe": {
   "number": 467,
@@ -2067,7 +2067,7 @@
  "11367627029979f69dbcb90b5dd4ec43cb023e06": {
   "number": 1129,
   "title": "[引擎日志][v8.1.4] vivo V2337A（手动上传）",
-  "count": 32
+  "count": 34
  },
  "82d851518dfaa0cf39a064e7e43f6a51f8f53d3e": {
   "number": 1085,
@@ -2382,7 +2382,7 @@
  "59182112e65f18db4a98d3a8c8f9ba3ea0056e8a": {
   "number": 2111,
   "title": "[引擎日志][v8.1.4] samsung SM-S9180（手动上传）",
-  "count": 2
+  "count": 3
  },
  "83aa9bfdf73b1e99d3225dbbb0ad81a242ba054d": {
   "number": 2108,
@@ -3197,7 +3197,7 @@
  "450a15d978a8af53f545b45e5cdcbc23d6935f68": {
   "number": 2153,
   "title": "[引擎日志][v2.1.10] vivo V2307A（手动上传）",
-  "count": 10
+  "count": 11
  },
  "943b55343d70a191d2720c59fae51b192bff2ad4": {
   "number": 2155,
@@ -3242,7 +3242,7 @@
  "cf415d45a37c2b0c0211dee0d10e646ca8c5cee2": {
   "number": 2163,
   "title": "[引擎日志][v2.1.10] vivo V2426A（手动上传）",
-  "count": 8
+  "count": 9
  },
  "b037b11acb27b8af3298b51f7f318adf909b94ce": {
   "number": 2162,
@@ -4312,7 +4312,7 @@
  "f0a19f8a5093993cbc271396ccc0dd52b00b17cf": {
   "number": 2822,
   "title": "[引擎日志][v2.1.40] vivo V2352GA（手动上传）",
-  "count": 24
+  "count": 25
  },
  "34fa7107ab27549f29caa507c76008f9b98d8459": {
   "number": 2820,
@@ -4972,7 +4972,7 @@
  "b889aeabea6bd0ba325e74fdbaf66239b686efd5": {
   "number": 3330,
   "title": "[引擎日志][v2.1.47] OPPO PGEM10（手动上传）",
-  "count": 2
+  "count": 3
  },
  "52a22251ca8ca2cc1a84fb0dc5723da30942d12a": {
   "number": 3327,
@@ -5172,7 +5172,7 @@
  "f7dd9277ee20daea8524a940d88df68805b56716": {
   "number": 3501,
   "title": "[引擎日志][v2.1.48] vivo V2546A（手动上传）",
-  "count": 1
+  "count": 2
  },
  "4d0f0f50d9be22e8570390d4e1b87b0ebc315c7a": {
   "number": 3500,
@@ -5242,6 +5242,26 @@
  "9ce3ea5b7db609ed97808262e38bf534b3f52233": {
   "number": 3556,
   "title": "[引擎日志][v2.1.49] Xiaomi M2102J2SC（手动上传）",
+  "count": 1
+ },
+ "ef67d13644d85a515353210cae186fa9fc781000": {
+  "number": 3574,
+  "title": "[引擎日志][v2.1.47] HONOR PGT-AN00（72小时自动 · 设备 4754c125）",
+  "count": 1
+ },
+ "ffb93ba8e1b901ffbd91d34f93d130f0a603bef9": {
+  "number": 3567,
+  "title": "[引擎日志][v2.1.49] HUAWEI JEF-AN20（手动上传）",
+  "count": 1
+ },
+ "5c30563b37d57bc30518a8305a602f09c57c746e": {
+  "number": 1951,
+  "title": "[引擎日志][v2.1.47] OPPO PGEM10（72小时自动 · 设备 bb28c886）",
+  "count": 1
+ },
+ "04cae06c269b5c87c991abc63254d7301214fe2f": {
+  "number": 3564,
+  "title": "[引擎日志][v2.1.47] OPPO PKM110（72小时自动 · 设备 125ba37c）",
   "count": 1
  }
 }
