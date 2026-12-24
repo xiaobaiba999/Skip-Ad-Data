@@ -1047,7 +1047,7 @@
  "1c1c1bfea4be94f37a30deecdd5019072f5dd7a8": {
   "number": 509,
   "title": "[引擎日志][v8.1.3] Redmi 25053RT47C（手动上传）",
-  "count": 14
+  "count": 15
  },
  "195580edc5cafc45695b3ea33d39752f42299731": {
   "number": 507,
@@ -1187,7 +1187,7 @@
  "02c42b89e86ea7db79dba654f36b3c9bbebc9314": {
   "number": 62,
   "title": "[引擎日志][v5.3.0] Xiaomi 2410DPN6CC（手动上传）",
-  "count": 130
+  "count": 131
  },
  "862eb5b1448c16a74253f0de292f5941eecae49c": {
   "number": 98,
@@ -1427,7 +1427,7 @@
  "00b440ccc64c8132a22f189a33395c20ba404b2d": {
   "number": 319,
   "title": "[引擎日志][v8.1.2] OnePlus PLR110（手动上传）",
-  "count": 13
+  "count": 14
  },
  "e8c71b8d5e1d41ab9e47ad9c84a0b4115cf98e82": {
   "number": 311,
@@ -1557,7 +1557,7 @@
  "d4bedf6c4870edc1d1f14a0ae0980817c3324de1": {
   "number": 123,
   "title": "[引擎日志][v7.15.14] vivo V2419A（手动上传）",
-  "count": 11
+  "count": 12
  },
  "8f42bcd4d7f9d63d6cd0df533b094d70d077500d": {
   "number": 114,
@@ -2062,7 +2062,7 @@
  "593b17d95df42161506e791aa4f93b257911b452": {
   "number": 1096,
   "title": "[引擎日志][v8.1.4] Xiaomi 23116PN5BC（手动上传）",
-  "count": 30
+  "count": 31
  },
  "11367627029979f69dbcb90b5dd4ec43cb023e06": {
   "number": 1129,
@@ -3442,7 +3442,7 @@
  "b91bdfe33cae91a342c4f0383405b85c0ff2042a": {
   "number": 2285,
   "title": "[引擎日志][v2.1.19] HUAWEI MNA-AL00（手动上传）",
-  "count": 3
+  "count": 4
  },
  "594140d5c0f72e14bc5481980ac8f110bb61def1": {
   "number": 2283,
@@ -3597,7 +3597,7 @@
  "8d7e4117a64eae8b36ca620236457dacfe857e5e": {
   "number": 2344,
   "title": "[引擎日志][v2.1.16] Xiaomi 25019PNF3C（手动上传）",
-  "count": 6
+  "count": 7
  },
  "d7335b48190961ac33026bb629cba130e34324d1": {
   "number": 2342,
@@ -3627,7 +3627,7 @@
  "6245a847ac9c551460a6294ba62a33a7da13084c": {
   "number": 2333,
   "title": "[引擎日志][v2.1.19] realme RMX5060（手动上传）",
-  "count": 1
+  "count": 2
  },
  "bf544467e9538813342e7d79eabcb903a01c4e57": {
   "number": 2332,
@@ -5352,6 +5352,16 @@
  "a23b6dc8e01d1307c24c041573cbd4cb2e577de0": {
   "number": 3602,
   "title": "[引擎日志][v2.1.49] HUAWEI ALN-AL10（手动上传）",
+  "count": 1
+ },
+ "4af60a0226d33875824c025ba35dfe3b96da9fa8": {
+  "number": 3644,
+  "title": "[意见反馈][v2.1.74] 广告没跳过 · 广告没跳过·mm（realme RMX6699）",
+  "count": 1
+ },
+ "7c34c96b8cf801857411376ebb4171e893c3994b": {
+  "number": 3642,
+  "title": "[引擎日志][v2.1.49] Lenovo TB322FC（手动上传）",
   "count": 1
  }
 }
