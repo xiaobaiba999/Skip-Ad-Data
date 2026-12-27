@@ -587,7 +587,7 @@
  "0716df3a54743c4dc5e85e6e5ac834547dfd5c56": {
   "number": 699,
   "title": "[引擎日志][v8.1.3] HONOR PPG-AN00（手动上传）",
-  "count": 36
+  "count": 37
  },
  "4fa3e46ba71be67dd2829cd9dfa1bee50695100a": {
   "number": 696,
@@ -3257,7 +3257,7 @@
  "49a497ffa3969f1c16043d704ebf2d4705287891": {
   "number": 2160,
   "title": "[引擎日志][v2.1.10] OnePlus PKG110（手动上传）",
-  "count": 11
+  "count": 12
  },
  "a052642774eb573646e0359586249359b5cc118e": {
   "number": 2159,
@@ -3487,7 +3487,7 @@
  "05c0c4124876fc198740e78e1b4e80a970d4a178": {
   "number": 2262,
   "title": "[引擎日志][v2.1.19] Redmi M2012K11AC（手动上传）",
-  "count": 3
+  "count": 4
  },
  "37161cec04bc43b1aead2fcac6cc41d1ebf26c04": {
   "number": 2260,
@@ -4127,7 +4127,7 @@
  "e33b2f3cf97388ef0f283edb503fa83772b020ae": {
   "number": 2725,
   "title": "[引擎日志][v2.1.37] vivo V2278A（手动上传）",
-  "count": 3
+  "count": 4
  },
  "83196536bca0495e4460048f30b4bc6a80c3549b": {
   "number": 2720,
@@ -5377,7 +5377,7 @@
  "6cd2ebbfff39927016efbbf23e07979fa5b4fb63": {
   "number": 3649,
   "title": "[引擎日志][v2.1.47] realme RMX6688（72小时自动 · 设备 0e7b28d5）",
-  "count": 1
+  "count": 2
  },
  "a31cfe4c71ba9ebb5fdf5e9d4c50dc5b1e86d1e4": {
   "number": 3674,
@@ -5607,7 +5607,7 @@
  "85506dff14a91f6776eaddd7d728726077cf7b38": {
   "number": 3847,
   "title": "[引擎日志][v2.1.49] OPPO PLL110（手动上传）",
-  "count": 2
+  "count": 3
  },
  "6ab7b9005876282e4116b6177b86cc156393e2e1": {
   "number": 3872,
@@ -5692,7 +5692,7 @@
  "cc8b38d5ec8c9956f5a52d9be527e91940bd8a5a": {
   "number": 3912,
   "title": "[引擎日志][v2.1.49] OnePlus PJE110（72小时自动 · 设备 a66d6efb）",
-  "count": 1
+  "count": 2
  },
  "61be33ce31153cfe5318a43928aa4b094a5d1687": {
   "number": 3910,
@@ -5702,6 +5702,21 @@
  "db23093f14d5bd82252362250ffa13801f20fcd6": {
   "number": 1778,
   "title": "[引擎日志][v2.1.16] Redmi 25053RT47C（72小时自动 · 设备 04e84b91）",
+  "count": 1
+ },
+ "d9e1d88bf30ecc6a289d99c27c4dfbe20f82a953": {
+  "number": 3920,
+  "title": "[意见反馈][v2.1.77] 广告没跳过 · 微信小程序还是不能跳过（Xiaomi 23116PN5BC）",
+  "count": 1
+ },
+ "70fe9998b422f9e4408e072394a8e193a3a375fa": {
+  "number": 3918,
+  "title": "[引擎日志][v2.1.77] HUAWEI LIO-AL00（手动上传）",
+  "count": 1
+ },
+ "fb1f0d56c21a510a1d008f5c232f23401b26a21f": {
+  "number": 3914,
+  "title": "[引擎日志][v2.1.37] LT_mobile S22（手动上传）",
   "count": 1
  }
 }
