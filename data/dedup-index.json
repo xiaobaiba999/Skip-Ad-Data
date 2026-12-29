@@ -487,7 +487,7 @@
  "6582bb22832fb4fd6a31d88a3d87b33bba81ea2e": {
   "number": 722,
   "title": "[引擎日志][v8.1.9] Redmi 23113RKC6C（手动上传）",
-  "count": 38
+  "count": 39
  },
  "c5b679765d11a7478e96434c6554ea3cfe8fada4": {
   "number": 721,
@@ -647,7 +647,7 @@
  "2ec97f3b238b71576b93007178a6d00883ccf2f0": {
   "number": 684,
   "title": "[引擎日志][v8.1.3] Xiaomi 2509FPN0BC（手动上传）",
-  "count": 41
+  "count": 42
  },
  "8847b55709f8c60cd4b96aaf73017c8f52f7f0d7": {
   "number": 683,
@@ -1172,7 +1172,7 @@
  "cf9d3cd612068289ee39bcb2ba3ddad6370b5749": {
   "number": 162,
   "title": "[引擎日志][v8.0.7] Redmi 24117RK2CC（手动上传）",
-  "count": 46
+  "count": 48
  },
  "9a170eddca61d94c2360d94059d4361fff655ff6": {
   "number": 117,
@@ -1187,7 +1187,7 @@
  "02c42b89e86ea7db79dba654f36b3c9bbebc9314": {
   "number": 62,
   "title": "[引擎日志][v5.3.0] Xiaomi 2410DPN6CC（手动上传）",
-  "count": 132
+  "count": 133
  },
  "862eb5b1448c16a74253f0de292f5941eecae49c": {
   "number": 98,
@@ -1412,7 +1412,7 @@
  "b4413f595248f85d6d3199575d46963ab890c072": {
   "number": 340,
   "title": "[引擎日志][v8.1.3] vivo V2408A（手动上传）",
-  "count": 61
+  "count": 62
  },
  "e5dc342da85c2a8c7c76d5589b95cf2dad89f1c2": {
   "number": 338,
@@ -1477,7 +1477,7 @@
  "01f26e392066a8b1551cd7953646ab27fab3cf77": {
   "number": 272,
   "title": "[引擎日志][v8.1.3] vivo V2507A（手动上传）",
-  "count": 33
+  "count": 34
  },
  "28b2e0197bc2c1322c17e92418cbc5ff8780273e": {
   "number": 269,
@@ -1497,7 +1497,7 @@
  "0a5382f698174df4d94d9bc26706e334a00962ff": {
   "number": 240,
   "title": "[引擎日志][v8.1.2] vivo V2454A（手动上传）",
-  "count": 42
+  "count": 44
  },
  "514665524dc132ed0fcf7fb9dc0d3c096d6f89eb": {
   "number": 232,
@@ -1652,7 +1652,7 @@
  "9c76b7cc4cc53992b5ee3ca391cc0d2bf6189bd0": {
   "number": 878,
   "title": "[引擎日志][v8.1.2] OnePlus PMS110（手动上传）",
-  "count": 8
+  "count": 9
  },
  "8e05904464ac27364e21a90c6b048a0a89474ce8": {
   "number": 877,
@@ -1932,7 +1932,7 @@
  "a0043545851dafd5fe09b77b7de4cea7698e848f": {
   "number": 969,
   "title": "[引擎日志][v8.2.1] realme RMX6688（手动上传）",
-  "count": 26
+  "count": 27
  },
  "bf3732ecd0497a36c9fdf8ffea65cb68e5ba77ee": {
   "number": 964,
@@ -2062,7 +2062,7 @@
  "593b17d95df42161506e791aa4f93b257911b452": {
   "number": 1096,
   "title": "[引擎日志][v8.1.4] Xiaomi 23116PN5BC（手动上传）",
-  "count": 36
+  "count": 37
  },
  "11367627029979f69dbcb90b5dd4ec43cb023e06": {
   "number": 1129,
@@ -2777,7 +2777,7 @@
  "a1247cfe8c430570ec0500815a6efe461d2d394f": {
   "number": 1854,
   "title": "[引擎日志][v8.2.10] Redmi 2407FRK8EC（手动上传）",
-  "count": 31
+  "count": 32
  },
  "c776f3043b1e540db5a7a8d21321246d2b889067": {
   "number": 1836,
@@ -3702,7 +3702,7 @@
  "d95b222faf9ad7c17434d84880fa8caf6246fef9": {
   "number": 2376,
   "title": "[引擎日志][v2.1.22] HONOR PTP-AN70（72小时自动 · 设备 942cc0f7）",
-  "count": 13
+  "count": 14
  },
  "6c18627f2cbfb4be7b9d709074f5f80cf7ba3f84": {
   "number": 2374,
@@ -4447,7 +4447,7 @@
  "aaadeb95787c0c821ba7d9259aa41e607a210e72": {
   "number": 2925,
   "title": "[引擎日志][v2.1.42] Redmi M098FE（72小时自动 · 设备 94076a2c）",
-  "count": 3
+  "count": 4
  },
  "5fd7282acbba5605ef55782295bdf7db93337ae9": {
   "number": 2922,
@@ -4732,7 +4732,7 @@
  "ea60c20003b821512546929a91521a2983b49288": {
   "number": 3137,
   "title": "[引擎日志][v2.1.47] vivo V2520A（手动上传）",
-  "count": 13
+  "count": 14
  },
  "6ba82bee4328951d1bc12bc8234e82e516c76969": {
   "number": 3136,
@@ -4847,7 +4847,7 @@
  "10598703ec5bc210b01d47bbc53f610533ae9c66": {
   "number": 3262,
   "title": "[引擎日志][v2.1.47] OPPO PKM110（手动上传）",
-  "count": 3
+  "count": 4
  },
  "d75b5179b180ebbb5b7d41293968001c61496b62": {
   "number": 3260,
@@ -5017,7 +5017,7 @@
  "602164c101d006af5abf767738e76a61befc7eb2": {
   "number": 3358,
   "title": "[引擎日志][v2.1.47] vivo V2243A（手动上传）",
-  "count": 5
+  "count": 6
  },
  "58ffeb130d97a3c5c62fb301bf5afd8cf5d8e5f7": {
   "number": 3356,
@@ -5392,7 +5392,7 @@
  "2773449644a721f7ec9610cecf32e6b33ceb6ea1": {
   "number": 3689,
   "title": "[意见反馈][v2.1.74] 其他 · 荣耀安装不了了，之前可以正常安装，现在直接不让安装，断网也不行（HONOR MLY-AN00）",
-  "count": 1
+  "count": 2
  },
  "d8986b19a78458e8d79feb084be5660eb7acdd03": {
   "number": 3688,
@@ -5512,7 +5512,7 @@
  "ae1469b709ed74450d9b891f162dab75724bd0da": {
   "number": 3755,
   "title": "[意见反馈][v2.1.76] 其他 · 报毒（HONOR PTP-AN70）",
-  "count": 1
+  "count": 2
  },
  "fb19461fd3f2728ff44c51e0233110b5fd170207": {
   "number": 3790,
@@ -5547,7 +5547,7 @@
  "e7b7ea8db3bc891dcb5f768df5305459cb5f3536": {
   "number": 3764,
   "title": "[意见反馈][v2.1.75] 更新下载问题 · 无法安装（OnePlus PHK110）",
-  "count": 1
+  "count": 2
  },
  "6aad5316cb3148eff52b81c74a89b9778573226d": {
   "number": 3816,
@@ -5647,7 +5647,7 @@
  "589a6284b3ee9de5dcd222c4fe891b24b61ad011": {
   "number": 3844,
   "title": "[意见反馈][v2.1.77] 更新下载问题 · 华为鸿蒙4提示恶意软件，不让安装。（HUAWEI BLK-AL80）",
-  "count": 1
+  "count": 2
  },
  "c6d49078a8ca5a1ec7f67e47afb8ab13919f04c9": {
   "number": 3843,
@@ -5687,7 +5687,7 @@
  "a2ecad184f795e3162b14d3c9004b58895eaf2f7": {
   "number": 3875,
   "title": "[意见反馈][v2.1.76] 更新下载问题 · 被华为提示有病毒，不让安装了（HUAWEI BRA-AL00）",
-  "count": 1
+  "count": 2
  },
  "cc8b38d5ec8c9956f5a52d9be527e91940bd8a5a": {
   "number": 3912,
@@ -5727,12 +5727,12 @@
  "e11319a05f038b5e38af6f0a2823c8a5d929f2a6": {
   "number": 3926,
   "title": "[意见反馈][v2.1.77] 更新下载问题 · 不能使用（Xiaomi 25019PNF3C）",
-  "count": 1
+  "count": 2
  },
  "752077fc8fc8dbe146473547c03d29dc2e87085a": {
   "number": 3925,
   "title": "[意见反馈][v2.1.77] 其他 · 无法使用（Xiaomi 25019PNF3C）",
-  "count": 1
+  "count": 2
  },
  "d258a374b091a35a6e993a27f8773ed58dc0a603": {
   "number": 3923,
@@ -5793,5 +5793,30 @@
   "number": 3953,
   "title": "[引擎日志][v2.1.49] Redmi 24117RK2CC（72小时自动 · 设备 95770a99）",
   "count": 2
+ },
+ "27ecfe04d168141cd8fcca77be5161189d785c2d": {
+  "number": 3996,
+  "title": "[引擎日志][v2.1.76] Android-x86 Standard PC (i440FX + PIIX, 1996)（手动上传）",
+  "count": 1
+ },
+ "e44cae162d9a5641aa465cbe4360275f21482053": {
+  "number": 3995,
+  "title": "[意见反馈][v2.1.77] 其他 · 红米手机遇到无法开启无障碍服务（Redmi 24117RK2CC）",
+  "count": 1
+ },
+ "c827c1d4fa1ffe4081bf3d582faea05a51b632dd": {
+  "number": 3981,
+  "title": "[意见反馈][v2.1.76] 更新下载问题 · 禁止安装（Redmi M098FE）",
+  "count": 1
+ },
+ "85fdf36d700018f54c2d4d8a107530cf6809e5c1": {
+  "number": 3992,
+  "title": "[引擎日志][v2.1.49] Xiaomi MI 8 Explorer Edition（72小时自动 · 设备 ba4e9984）",
+  "count": 1
+ },
+ "b240e2275b9f1f25257e990564087fcdb5a5202a": {
+  "number": 3978,
+  "title": "[意见反馈][v2.1.77] 广告没跳过 · 酷安广告不能跳了（Xiaomi 23116PN5BC）",
+  "count": 1
  }
 }
