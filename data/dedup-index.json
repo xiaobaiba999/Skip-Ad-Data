@@ -587,7 +587,7 @@
  "0716df3a54743c4dc5e85e6e5ac834547dfd5c56": {
   "number": 699,
   "title": "[引擎日志][v8.1.3] HONOR PPG-AN00（手动上传）",
-  "count": 38
+  "count": 40
  },
  "4fa3e46ba71be67dd2829cd9dfa1bee50695100a": {
   "number": 696,
@@ -752,7 +752,7 @@
  "fc501592834d08fba95c6b82a23ace94e3c7417a": {
   "number": 640,
   "title": "[引擎日志][v8.1.4] samsung SM-S9280（手动上传）",
-  "count": 8
+  "count": 9
  },
  "ec486870111fd5544451e76da27177e4b72c0e5d": {
   "number": 631,
@@ -1492,12 +1492,12 @@
  "7ab37393123d912a459073c67b5516e89e9cb36d": {
   "number": 249,
   "title": "[引擎日志][v8.1.2] Redmi 24122RKC7C（手动上传）",
-  "count": 5
+  "count": 6
  },
  "0a5382f698174df4d94d9bc26706e334a00962ff": {
   "number": 240,
   "title": "[引擎日志][v8.1.2] vivo V2454A（手动上传）",
-  "count": 46
+  "count": 47
  },
  "514665524dc132ed0fcf7fb9dc0d3c096d6f89eb": {
   "number": 232,
@@ -2382,7 +2382,7 @@
  "59182112e65f18db4a98d3a8c8f9ba3ea0056e8a": {
   "number": 2111,
   "title": "[引擎日志][v8.1.4] samsung SM-S9180（手动上传）",
-  "count": 3
+  "count": 4
  },
  "83aa9bfdf73b1e99d3225dbbb0ad81a242ba054d": {
   "number": 2108,
@@ -3442,7 +3442,7 @@
  "b91bdfe33cae91a342c4f0383405b85c0ff2042a": {
   "number": 2285,
   "title": "[引擎日志][v2.1.19] HUAWEI MNA-AL00（手动上传）",
-  "count": 6
+  "count": 7
  },
  "594140d5c0f72e14bc5481980ac8f110bb61def1": {
   "number": 2283,
@@ -3487,7 +3487,7 @@
  "05c0c4124876fc198740e78e1b4e80a970d4a178": {
   "number": 2262,
   "title": "[引擎日志][v2.1.19] Redmi M2012K11AC（手动上传）",
-  "count": 9
+  "count": 10
  },
  "37161cec04bc43b1aead2fcac6cc41d1ebf26c04": {
   "number": 2260,
@@ -3507,7 +3507,7 @@
  "bbaee3f1201f69a49c726a8ae5e8260baf08647f": {
   "number": 2312,
   "title": "[引擎日志][v2.1.19] vivo V2338A（手动上传）",
-  "count": 6
+  "count": 7
  },
  "8c0afb0eb19b795e303e1540fce2d3a2da782716": {
   "number": 2307,
@@ -5217,7 +5217,7 @@
  "f0c8d9ad74e210d687d75d57bb4e7e4578486ab7": {
   "number": 3533,
   "title": "[引擎日志][v2.1.20] vivo V2357A（72小时自动 · 设备 04d1ecd6）",
-  "count": 1
+  "count": 2
  },
  "c526996348a989ea21d3aa13a355ff02fbc312a8": {
   "number": 3532,
@@ -5822,7 +5822,7 @@
  "8e9a6b0e5bacde38dde81100864f80429d57ec9c": {
   "number": 4018,
   "title": "[意见反馈][v2.1.77] 其他 · 权限给予不了（Redmi 23113RKC6C）",
-  "count": 1
+  "count": 2
  },
  "de9e0e879ca2e84690cd21be04fddd66a741bc2b": {
   "number": 4016,
@@ -5852,6 +5852,26 @@
  "ba1e876a9f52ae3dad09786a140d43b2edf3783f": {
   "number": 4004,
   "title": "[意见反馈][v2.1.77] 误触误跳 · 误触误跳·market（Redmi 23113RKC6C）",
+  "count": 1
+ },
+ "3b55c729e230874880ed35dad8f18514c9ecf689": {
+  "number": 4028,
+  "title": "[引擎日志][v2.1.76] Xiaomi 2106118C（72小时自动 · 设备 2fc04e26）",
+  "count": 1
+ },
+ "b3462f8b9f371e386f384fb11c3e04c5484a758b": {
+  "number": 4024,
+  "title": "[引擎日志][v2.1.77] HONOR ANB-AN00（72小时自动 · 设备 c36e9420）",
+  "count": 1
+ },
+ "97bd2a953d3973472148fae1cbac2cb59252e825": {
+  "number": 774,
+  "title": "[引擎日志][v2.1.77] realme RMX8899（72小时自动 · 设备 98f97186）",
+  "count": 1
+ },
+ "fca497316e03887467325a7e7c90232812595cf1": {
+  "number": 4022,
+  "title": "[意见反馈][v2.1.77] 其他 · 荣耀手机报毒（HONOR PTP-AN70）",
   "count": 1
  }
 }
