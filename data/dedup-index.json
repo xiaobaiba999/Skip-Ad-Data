@@ -487,7 +487,7 @@
  "6582bb22832fb4fd6a31d88a3d87b33bba81ea2e": {
   "number": 722,
   "title": "[引擎日志][v8.1.9] Redmi 23113RKC6C（手动上传）",
-  "count": 40
+  "count": 41
  },
  "c5b679765d11a7478e96434c6554ea3cfe8fada4": {
   "number": 721,
@@ -1332,7 +1332,7 @@
  "76de0cb583cf602cf885b5495f825fb7d4858389": {
   "number": 404,
   "title": "[引擎日志][v8.1.3] nubia NX721J（手动上传）",
-  "count": 20
+  "count": 21
  },
  "12423018f7c1eded8c89470a35d4085dc971362a": {
   "number": 396,
@@ -1477,7 +1477,7 @@
  "01f26e392066a8b1551cd7953646ab27fab3cf77": {
   "number": 272,
   "title": "[引擎日志][v8.1.3] vivo V2507A（手动上传）",
-  "count": 34
+  "count": 35
  },
  "28b2e0197bc2c1322c17e92418cbc5ff8780273e": {
   "number": 269,
@@ -3247,7 +3247,7 @@
  "b037b11acb27b8af3298b51f7f318adf909b94ce": {
   "number": 2162,
   "title": "[引擎日志][v2.1.10] Redmi 25102RKBEC（手动上传）",
-  "count": 20
+  "count": 21
  },
  "239b2b8864281e87135a1369e92be9ac58457fc2": {
   "number": 2161,
@@ -3407,7 +3407,7 @@
  "50d7426411f531977677b075d0d9d51bc3aa0f34": {
   "number": 2241,
   "title": "[引擎日志][v2.1.16] Xiaomi M154FF（手动上传）",
-  "count": 15
+  "count": 16
  },
  "bead236a51737862298261edb2d72ef7b439cd14": {
   "number": 2240,
@@ -3442,7 +3442,7 @@
  "b91bdfe33cae91a342c4f0383405b85c0ff2042a": {
   "number": 2285,
   "title": "[引擎日志][v2.1.19] HUAWEI MNA-AL00（手动上传）",
-  "count": 7
+  "count": 8
  },
  "594140d5c0f72e14bc5481980ac8f110bb61def1": {
   "number": 2283,
@@ -4847,7 +4847,7 @@
  "10598703ec5bc210b01d47bbc53f610533ae9c66": {
   "number": 3262,
   "title": "[引擎日志][v2.1.47] OPPO PKM110（手动上传）",
-  "count": 7
+  "count": 8
  },
  "d75b5179b180ebbb5b7d41293968001c61496b62": {
   "number": 3260,
@@ -5477,7 +5477,7 @@
  "3acc666a7472d5e837bee00000467a7b634f2e56": {
   "number": 3700,
   "title": "[引擎日志][v2.1.74] OnePlus PYB110（手动上传）",
-  "count": 3
+  "count": 4
  },
  "83f9ace3f4bf3aa53964abf37dd3a78ff12fb9c0": {
   "number": 3697,
@@ -5832,7 +5832,7 @@
  "9e213a1ca397c09ae1d8df56aa8ab06e704b8eae": {
   "number": 4014,
   "title": "[引擎日志][v2.1.17] vivo V2547A（手动上传）",
-  "count": 1
+  "count": 2
  },
  "8e4393ae93ef701a1f075091ad3c6e7cba2b8904": {
   "number": 4013,
@@ -5872,6 +5872,16 @@
  "fca497316e03887467325a7e7c90232812595cf1": {
   "number": 4022,
   "title": "[意见反馈][v2.1.77] 其他 · 荣耀手机报毒（HONOR PTP-AN70）",
+  "count": 1
+ },
+ "c8db390d1fd4c97c76c16d69c4578646dc6281d6": {
+  "number": 4040,
+  "title": "[引擎日志][v2.1.77] HONOR PPG-AN00（72小时自动 · 设备 c924e650）",
+  "count": 1
+ },
+ "67e5e7f7812a64d5d656e6e095fbe2da31167ae9": {
+  "number": 4034,
+  "title": "[引擎日志][v2.1.49] HUAWEI ELS-AN10（手动上传）",
   "count": 1
  }
 }
