@@ -1472,7 +1472,7 @@
  "c220e186726d9be7c55de22762ef5f1b664b90f6": {
   "number": 275,
   "title": "[引擎日志][v8.1.3] Xiaomi 23127PN0CC（手动上传）",
-  "count": 75
+  "count": 76
  },
  "01f26e392066a8b1551cd7953646ab27fab3cf77": {
   "number": 272,
@@ -1487,7 +1487,7 @@
  "1784e6c3625370e5771580caaa415e9730148917": {
   "number": 268,
   "title": "[引擎日志][v8.1.2] Xiaomi 24129PN74C（手动上传）",
-  "count": 31
+  "count": 33
  },
  "7ab37393123d912a459073c67b5516e89e9cb36d": {
   "number": 249,
@@ -1892,7 +1892,7 @@
  "68d2ed1c97d9ce0a5de598f010a85cc206ab42d4": {
   "number": 1019,
   "title": "[引擎日志][v8.1.3] HONOR AAP-AN00（手动上传）",
-  "count": 8
+  "count": 9
  },
  "f20f7f292a5de527543ccad4caf7347f0060bae2": {
   "number": 1015,
@@ -3262,7 +3262,7 @@
  "a052642774eb573646e0359586249359b5cc118e": {
   "number": 2159,
   "title": "[引擎日志][v2.1.10] vivo V2502A（手动上传）",
-  "count": 8
+  "count": 9
  },
  "a169147a590ed4e579a520c76730a618da34c31c": {
   "number": 2183,
@@ -3857,7 +3857,7 @@
  "cb1a00f5e7f129abe5448d907619f55d90f0fc36": {
   "number": 2565,
   "title": "[引擎日志][v2.1.32] Redmi 23013RK75C（72小时自动 · 设备 ea233963）",
-  "count": 5
+  "count": 7
  },
  "3b330eae4ae6ffa70169aff15970c8c2856131a2": {
   "number": 2559,
@@ -4847,7 +4847,7 @@
  "10598703ec5bc210b01d47bbc53f610533ae9c66": {
   "number": 3262,
   "title": "[引擎日志][v2.1.47] OPPO PKM110（手动上传）",
-  "count": 8
+  "count": 10
  },
  "d75b5179b180ebbb5b7d41293968001c61496b62": {
   "number": 3260,
@@ -5067,7 +5067,7 @@
  "c265af914e09f19d457772c1b3167f4f8e16cbea": {
   "number": 3403,
   "title": "[引擎日志][v2.1.47] OPPO PKJ110（手动上传）",
-  "count": 6
+  "count": 7
  },
  "db784d548576504882ddb68ea16da90a4129a149": {
   "number": 3464,
@@ -5222,7 +5222,7 @@
  "c526996348a989ea21d3aa13a355ff02fbc312a8": {
   "number": 3532,
   "title": "[引擎日志][v2.1.21] Xiaomi 25098PN5AC（72小时自动 · 设备 1ea312f7）",
-  "count": 1
+  "count": 2
  },
  "bef50435f0ccc976438de4d0a8e2d1830bbf4a12": {
   "number": 3530,
@@ -5877,11 +5877,16 @@
  "c8db390d1fd4c97c76c16d69c4578646dc6281d6": {
   "number": 4040,
   "title": "[引擎日志][v2.1.77] HONOR PPG-AN00（72小时自动 · 设备 c924e650）",
-  "count": 1
+  "count": 2
  },
  "67e5e7f7812a64d5d656e6e095fbe2da31167ae9": {
   "number": 4034,
   "title": "[引擎日志][v2.1.49] HUAWEI ELS-AN10（手动上传）",
+  "count": 1
+ },
+ "7402ac73295514e35a5b66d4b4922178ad371a7f": {
+  "number": 4046,
+  "title": "[引擎日志][v2.1.77] Xiaomi 25128PNA1C（手动上传）",
   "count": 1
  }
 }
