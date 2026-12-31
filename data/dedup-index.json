@@ -1177,7 +1177,7 @@
  "9a170eddca61d94c2360d94059d4361fff655ff6": {
   "number": 117,
   "title": "[引擎日志][v7.15.13] OnePlus PJZ110（手动上传）",
-  "count": 17
+  "count": 19
  },
  "94b9a8f4743ce527ec94eb5ef5d4705e456f65f1": {
   "number": 132,
@@ -5977,7 +5977,7 @@
  "0f72a7a8c3715e770e6db1ef1e0a2d4ee2274810": {
   "number": 4125,
   "title": "[引擎日志][v2.1.47] Redmi 25053RT47C（72小时自动 · 设备 1adeccb2）",
-  "count": 1
+  "count": 2
  },
  "4e1a21421d1efbc9292c79bef413132ae106cb58": {
   "number": 4120,
@@ -6012,6 +6012,11 @@
  "232ba1006ce3a46c15fe263fccd216f6d85c90fd": {
   "number": 4112,
   "title": "[引擎日志][v2.1.20] HONOR NTN-AN20（72小时自动 · 设备 97dd33ef）",
+  "count": 1
+ },
+ "b05e763749662a234fcb5e191dde786ee6423127": {
+  "number": 4128,
+  "title": "[引擎日志][v2.1.19] Xiaomi 2605EPN8EC（手动上传）",
   "count": 1
  }
 }
